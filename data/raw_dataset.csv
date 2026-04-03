@@ -1,0 +1,121 @@
+Order ID,Order Date,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+CA-2019-100001,2020-10-16,West,Technology,Copiers,456.9,4,0.5,-110.46
+CA-2019-100002,2020-03-08,West,Technology,Phones,456.91,4,0.5,-100.03
+CA-2019-100003,2020-10-27,South,Technology,Machines,1454.69,10,0.05,325.62
+CA-2019-100004,2019-12-15,Central,Technology,Accessories,307.57,6,0.2,57.33
+CA-2019-100005,2020-09-10,Central,Technology,Machines,640.59,9,0.0,136.12
+CA-2019-100006,2021-04-29,Central,Office Supplies,Binders,487.41,12,0.15,118.06
+CA-2019-100007,2021-05-25,East,Technology,Machines,1146.48,5,0.05,167.74
+CA-2019-100008,2019-08-03,Central,Office Supplies,Paper,2916.17,10,0.1,220.58
+CA-2019-100009,2020-01-24,Central,Office Supplies,Art,1370.19,4,0.0,184.94
+CA-2019-100010,2019-02-02,Central,Furniture,Tables,229.42,2,0.2,9.9
+CA-2019-100011,2020-05-26,South,Office Supplies,Storage,346.71,3,0.5,-51.85
+CA-2019-100012,2021-02-03,South,Office Supplies,Storage,723.62,6,0.5,-114.93
+CA-2019-100013,2021-02-12,West,Technology,Accessories,912.71,11,0.0,157.3
+CA-2019-100014,2020-09-02,South,Office Supplies,Labels,2983.8,9,0.0,726.88
+CA-2019-100015,2020-07-03,Central,Office Supplies,Labels,247.21,2,0.0,76.37
+CA-2019-100016,2021-06-15,Central,Office Supplies,Binders,4113.98,9,0.15,861.1
+CA-2019-100017,2020-06-03,East,Technology,Copiers,801.01,3,0.5,-57.77
+CA-2019-100018,2020-09-05,Central,Furniture,Chairs,932.46,2,0.15,66.47
+CA-2019-100019,2019-09-04,West,Technology,Machines,889.18,2,0.05,79.27
+CA-2019-100020,2020-05-01,East,Furniture,Bookcases,1781.65,10,0.5,-187.83
+CA-2019-100021,2020-12-07,East,Office Supplies,Labels,3275.95,7,0.35,408.96
+CA-2019-100022,2020-04-07,West,Technology,Accessories,323.21,2,0.1,56.43
+CA-2019-100023,2019-01-08,West,Office Supplies,Paper,129.91,4,0.2,1.45
+CA-2019-100024,2019-09-01,Central,Office Supplies,Storage,1051.39,4,0.35,-17.04
+CA-2019-100025,2020-04-29,South,Technology,Phones,572.38,2,0.25,44.46
+CA-2019-100026,2021-01-16,West,Office Supplies,Paper,176.99,1,0.0,24.72
+CA-2019-100027,2019-07-14,South,Technology,Machines,363.83,3,0.0,67.8
+CA-2019-100028,2021-06-01,West,Technology,Phones,922.25,2,0.05,142.83
+CA-2019-100029,2020-05-07,East,Furniture,Chairs,603.18,3,0.15,137.98
+CA-2019-100030,2021-03-14,South,Furniture,Tables,5942.55,12,0.5,-739.72
+CA-2019-100031,2020-05-13,East,Technology,Copiers,1786.12,4,0.5,-441.29
+CA-2019-100032,2019-11-18,West,Technology,Machines,3764.15,9,0.0,1169.1
+CA-2019-100033,2019-03-24,East,Technology,Phones,4154.67,11,0.1,716.15
+CA-2019-100034,2019-02-10,West,Furniture,Bookcases,2436.27,10,0.15,154.01
+CA-2019-100035,2021-01-03,Central,Technology,Copiers,481.06,7,0.35,-0.23
+CA-2019-100036,2021-02-08,West,Technology,Machines,5161.88,10,0.0,1079.0
+CA-2019-100037,2020-06-02,Central,Technology,Copiers,762.22,2,0.05,123.77
+CA-2019-100038,2020-07-10,Central,Office Supplies,Art,308.16,1,0.0,94.09
+CA-2019-100039,2019-05-18,Central,Technology,Phones,2823.34,12,0.1,577.83
+CA-2019-100040,2019-07-28,Central,Office Supplies,Storage,2252.69,5,0.0,523.14
+CA-2019-100041,2021-04-29,Central,Technology,Phones,2179.1,6,0.15,116.44
+CA-2019-100042,2020-03-28,South,Office Supplies,Paper,92.0,2,0.05,17.28
+CA-2019-100043,2021-05-04,Central,Office Supplies,Art,512.27,3,0.2,101.43
+CA-2019-100044,2021-03-26,West,Furniture,Chairs,1146.16,11,0.5,-90.7
+CA-2019-100045,2020-02-21,East,Technology,Accessories,1022.71,3,0.2,175.61
+CA-2019-100046,2020-02-26,East,Furniture,Chairs,744.07,12,0.35,-15.34
+CA-2019-100047,2021-04-16,South,Furniture,Tables,446.59,4,0.25,20.93
+CA-2019-100048,2021-06-04,West,Furniture,Tables,2702.86,11,0.5,-518.8
+CA-2019-100049,2019-01-29,West,Furniture,Chairs,4029.43,10,0.0,899.28
+CA-2019-100050,2019-12-20,Central,Furniture,Bookcases,595.8,9,0.1,57.73
+CA-2019-100051,2020-12-26,South,Technology,Accessories,1352.29,6,0.2,183.62
+CA-2019-100052,2020-11-10,West,Office Supplies,Labels,1266.54,9,0.25,163.11
+CA-2019-100053,2020-07-21,East,Technology,Machines,4907.94,11,0.05,1002.73
+CA-2019-100054,2019-11-05,South,Office Supplies,Paper,659.9,5,0.2,66.06
+CA-2019-100055,2020-03-28,East,Office Supplies,Storage,871.97,12,0.5,-108.19
+CA-2019-100056,2020-09-26,Central,Technology,Accessories,1744.16,11,0.05,112.63
+CA-2019-100057,2019-09-08,South,Office Supplies,Paper,1589.0,8,0.1,325.48
+CA-2019-100058,2020-01-29,South,Furniture,Chairs,761.33,3,0.0,203.14
+CA-2019-100059,2019-08-13,East,Office Supplies,Art,223.4,8,0.0,42.35
+CA-2019-100060,2021-03-31,South,Office Supplies,Art,2770.23,9,0.35,175.07
+CA-2019-100061,2021-01-06,South,Office Supplies,Storage,1002.41,3,0.15,189.16
+CA-2019-100062,2021-05-10,Central,Office Supplies,Storage,1228.64,11,0.15,86.18
+CA-2019-100063,2019-12-10,Central,Office Supplies,Paper,216.14,3,0.05,48.8
+CA-2019-100064,2019-03-07,South,Furniture,Tables,1672.6,9,0.25,101.13
+CA-2019-100065,2021-02-27,West,Office Supplies,Storage,81.08,8,0.25,13.25
+CA-2019-100066,2021-05-05,South,Office Supplies,Art,4034.03,10,0.15,469.13
+CA-2019-100067,2019-01-30,South,Furniture,Bookcases,4235.47,11,0.35,546.87
+CA-2019-100068,2020-09-29,West,Furniture,Bookcases,2634.71,10,0.25,10.87
+CA-2019-100069,2020-04-17,East,Technology,Copiers,1054.3,7,0.2,176.0
+CA-2019-100070,2020-01-24,Central,Furniture,Tables,464.01,2,0.0,148.47
+CA-2019-100071,2019-12-25,East,Office Supplies,Paper,243.82,11,0.1,20.48
+CA-2019-100072,2019-01-21,East,Technology,Accessories,2477.86,8,0.1,361.42
+CA-2019-100073,2019-09-20,Central,Technology,Phones,1150.0,3,0.0,348.37
+CA-2019-100074,2020-08-12,South,Furniture,Bookcases,175.88,4,0.1,10.79
+CA-2019-100075,2021-03-02,Central,Office Supplies,Art,734.1,2,0.0,119.9
+CA-2019-100076,2020-03-14,Central,Technology,Copiers,420.6,1,0.0,77.41
+CA-2019-100077,2020-01-06,South,Office Supplies,Binders,604.89,7,0.15,95.31
+CA-2019-100078,2020-07-05,South,Furniture,Tables,3065.85,12,0.1,708.19
+CA-2019-100079,2019-03-30,Central,Furniture,Chairs,2183.89,8,0.2,3.66
+CA-2019-100080,2021-05-21,Central,Technology,Machines,611.53,4,0.15,133.42
+CA-2019-100081,2020-12-19,Central,Office Supplies,Paper,3365.6,9,0.25,277.54
+CA-2019-100082,2021-02-15,East,Office Supplies,Storage,3493.8,11,0.0,357.53
+CA-2019-100083,2019-08-15,South,Office Supplies,Binders,1448.12,5,0.5,-218.94
+CA-2019-100084,2020-03-11,Central,Furniture,Bookcases,945.74,8,0.0,239.37
+CA-2019-100085,2019-11-20,West,Office Supplies,Art,986.31,12,0.35,-8.88
+CA-2019-100086,2020-08-26,Central,Technology,Accessories,490.54,5,0.0,122.6
+CA-2019-100087,2019-05-10,Central,Technology,Phones,1398.54,9,0.35,-64.84
+CA-2019-100088,2019-01-13,Central,Furniture,Tables,1445.91,8,0.15,335.58
+CA-2019-100089,2020-05-04,West,Technology,Machines,338.61,8,0.0,39.42
+CA-2019-100090,2021-04-10,Central,Technology,Accessories,496.53,2,0.1,108.33
+CA-2019-100091,2020-01-25,South,Furniture,Tables,4195.77,10,0.0,949.55
+CA-2019-100092,2021-01-27,West,Technology,Accessories,1345.27,5,0.05,254.65
+CA-2019-100093,2019-06-10,West,Furniture,Tables,3042.33,12,0.1,318.44
+CA-2019-100094,2019-10-17,South,Technology,Accessories,1847.92,5,0.1,252.37
+CA-2019-100095,2020-07-11,East,Office Supplies,Binders,1626.82,5,0.05,400.49
+CA-2019-100096,2020-09-01,Central,Furniture,Chairs,2648.92,8,0.15,347.3
+CA-2019-100097,2020-05-20,South,Technology,Phones,2401.1,7,0.0,244.72
+CA-2019-100098,2020-11-21,West,Office Supplies,Labels,277.65,10,0.35,11.96
+CA-2019-100099,2020-03-28,Central,Technology,Machines,4616.32,11,0.35,29.28
+CA-2019-100100,2019-12-08,Central,Office Supplies,Paper,488.12,3,0.15,82.13
+CA-2019-100101,2020-02-15,West,Furniture,Chairs,634.7,6,0.25,105.37
+CA-2019-100102,2021-04-24,West,Office Supplies,Art,1382.29,8,0.2,187.53
+CA-2019-100103,2020-05-25,South,Technology,Accessories,1414.64,5,0.35,170.9
+CA-2019-100104,2020-05-11,West,Technology,Accessories,950.31,12,0.5,-167.51
+CA-2019-100105,2019-08-19,West,Furniture,Chairs,4131.87,11,0.15,549.68
+CA-2019-100106,2019-10-07,South,Furniture,Tables,750.09,4,0.1,189.18
+CA-2019-100107,2020-06-04,East,Technology,Copiers,1203.17,7,0.15,246.01
+CA-2019-100108,2019-10-17,Central,Office Supplies,Art,2208.38,11,0.5,-354.87
+CA-2019-100109,2019-12-07,South,Furniture,Tables,1627.63,4,0.25,42.08
+CA-2019-100110,2021-03-05,South,Technology,Copiers,2927.72,12,0.25,174.81
+CA-2019-100111,2020-11-10,East,Furniture,Chairs,708.71,3,0.0,205.39
+CA-2019-100112,2020-03-26,West,Office Supplies,Storage,318.48,1,0.05,24.36
+CA-2019-100113,2021-03-11,Central,Furniture,Bookcases,1926.72,12,0.2,361.24
+CA-2019-100114,2021-05-29,South,Furniture,Bookcases,4785.61,12,0.5,-1206.82
+CA-2019-100115,2019-03-12,East,Office Supplies,Labels,1325.5,4,0.0,347.93
+CA-2019-100116,2020-12-21,West,Furniture,Chairs,1446.34,12,0.2,252.83
+CA-2019-100117,2019-10-28,Central,Furniture,Tables,338.63,3,0.05,33.52
+CA-2019-100118,2019-03-22,South,Office Supplies,Binders,2939.33,8,0.35,201.7
+CA-2019-100119,2020-04-15,Central,Office Supplies,Paper,3423.88,8,0.05,261.11
+CA-2019-100120,2019-12-20,Central,Office Supplies,Storage,1569.88,12,0.1,424.27
